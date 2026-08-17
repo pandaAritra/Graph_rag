@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Graph Explorer</title>
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    body {
+      display: flex;
+      flex-direction: row; /* Puts sidebar on left, graph on right */
+      height: 100vh;
+      width: 100vw;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      overflow: hidden;
+    }
+
+    /* LEFT SIDEBAR */
+    #sidebar {
+      width: 380px;
+      min-width: 380px;
+      height: 100vh;
+      background-color: #1e293b;
+      border-right: 1px solid #334155;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      gap: 18px;
+      overflow-y: auto;
+      z-index: 10;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: #38bdf8;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 8px;
+    }
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    label {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+    input[type="text"], input[type="file"] {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      background-color: #0f172a;
+      color: #f8fafc;
+      font-size: 0.9rem;
+    }
+    button {
+      padding: 10px 14px;
+      border: none;
+      border-radius: 6px;
+      background-color: #0284c7;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background-color: #0369a1;
+    }
+    button.secondary {
+      background-color: #334155;
+    }
+    button.secondary:hover {
+      background-color: #475569;
+    }
+
+    /* RIGHT MAIN AREA (THE GRAPH CANVAS) */
+    #main-container {
+      flex: 1; /* Takes all remaining width */
+      height: 100vh;
+      position: relative;
+      background-color: #090d16;
+    }
+
+    #network {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* POPUP INSPECTOR OVERLAY */
+    #inspector {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 320px;
+      background: rgba(30, 41, 59, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid #475569;
+      border-radius: 8px;
+      padding: 16px;
+      display: none;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      z-index: 20;
+    }
+    #inspector h3 {
+      color: #38bdf8;
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+    #inspector p {
+      font-size: 0.85rem;
+      line-height: 1.4;
+      margin-bottom: 6px;
+      color: #cbd5e1;
+    }
+    #inspector .badge {
+      display: inline-block;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #0369a1;
+      color: white;
+      font-size: 0.75rem;
+      margin-bottom: 8px;
+    }
+    .status-msg {
+      font-size: 0.8rem;
+      color: #10b981;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LEFT COLUMN: CONTROLS ONLY -->
+  <div id="sidebar">
+    <h2>KG Controls</h2>
+
+    <!-- 1. Document Upload -->
+    <div class="section">
+      <label><b>1. Ingest Documents (1-5 files)</b></label>
+      <input type="file" id="fileInput" multiple accept=".txt,.md" />
+      <button onclick="uploadFiles()">Build / Rebuild Graph</button>
+      <div id="uploadStatus" class="status-msg"></div>
+    </div>
+
+    <!-- 2. Chatbot & Query -->
+   <!-- In sidebar -->
+<div class="section">
+  <label><b>2. Ask Chatbot (GraphRAG)</b></label>
+  <input type="text" id="queryEntity" placeholder="e.g. who acquired deepmind" />
+  <button onclick="queryGraph()">Ask Gemini</button>
+  <button class="secondary" onclick="fetchWholeGraph()">Show Full Graph</button>
+
+  <!-- LLM Answer Box -->
+  <div id="aiResponseBox" style="display:none; background:#0f172a; border:1px solid #38bdf8; border-radius:6px; padding:10px; font-size:0.85rem; color:#f1f5f9; line-height:1.4;">
+    <b style="color:#38bdf8;">Gemini Response:</b>
+    <p id="aiAnswerText" style="margin-top:4px;"></p>
+  </div>
+
+  <div id="queryStatus" class="status-msg"></div>
+</div>  
+  </div>
+
+  <!-- RIGHT COLUMN: FULL GRAPH CANVAS -->
+  <div id="main-container">
+    <div id="network"></div>
+
+    <div id="inspector">
+      <h3 id="inspectTitle">Details</h3>
+      <div id="inspectContent"></div>
+      <button class="secondary" style="margin-top: 10px; width: 100%;" onclick="closeInspector()">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = "http://localhost:8000";
+    let network = null;
+    let rawGraphData = { nodes: [], links: [] };
+
+    async function fetchWholeGraph() {
+      try {
+        document.getElementById("queryStatus").innerText = "Loading full graph...";
+        const res = await fetch(`${API_BASE}/graph`);
+        const data = await res.json();
+        rawGraphData = data;
+        renderGraph(data.nodes, data.links);
+        document.getElementById("queryStatus").innerText = `Loaded ${data.nodes.length} nodes.`;
+      } catch (err) {
+        document.getElementById("queryStatus").innerText = "Backend connection error.";
+      }
+    }
+
+    async function queryGraph() {
+      const queryText = document.getElementById("queryEntity").value.trim();
+      if (!queryText) return;
+
+      const statusEl = document.getElementById("queryStatus");
+      const responseBox = document.getElementById("aiResponseBox");
+      const answerText = document.getElementById("aiAnswerText");
+
+      statusEl.innerText = "Querying Graph & Grok LLM...";
+      responseBox.style.display = "none";
+
+      try {
+        const res = await fetch(`${API_BASE}/query`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query: queryText, k_hops: 2 })
+        });
+        const data = await res.json();
+
+        responseBox.style.display = "block";
+        answerText.innerText = data.answer;
+        statusEl.innerText = `Retrieved ${data.total_nodes} nodes as context.`;
+
+        if (data.nodes && data.nodes.length > 0) {
+          highlightSubgraph(data.nodes, data.links, data.seed_entity || data.nodes[0].id);
+        }
+      } catch (err) {
+        statusEl.innerText = "Query failed.";
+      }
+    }
+
+    async function uploadFiles() {
+      const input = document.getElementById("fileInput");
+      if (input.files.length === 0) return alert("Select at least 1 file.");
+
+      const formData = new FormData();
+      for (let i = 0; i < input.files.length; i++) {
+        formData.append("files", input.files[i]);
+      }
+
+      document.getElementById("uploadStatus").innerText = "Building graph...";
+      try {
+        const res = await fetch(`${API_BASE}/documents`, {
+          method: "POST",
+          body: formData
+        });
+        const result = await res.json();
+        document.getElementById("uploadStatus").innerText = `Created ${result.nodes} nodes.`;
+        fetchWholeGraph();
+      } catch (err) {
+        document.getElementById("uploadStatus").innerText = "Upload failed.";
+      }
+    }
+
+    function renderGraph(nodesData, linksData) {
+      const container = document.getElementById("network");
+
+      const nodes = new vis.DataSet(
+        nodesData.map(n => ({
+          id: n.id,
+          label: n.id,
+          color: { background: "#0284c7", border: "#38bdf8" },
+          font: { color: "#ffffff", size: 14 },
+          shape: "box",
+          margin: 10,
+          original: n
+        }))
+      );
+
+      const edges = new vis.DataSet(
+        linksData.map(l => ({
+          from: l.source,
+          to: l.target,
+          label: l.relation || "",
+          arrows: "to",
+          color: { color: "#64748b", highlight: "#38bdf8" },
+          font: { color: "#94a3b8", size: 11, align: "middle" },
+          original: l
+        }))
+      );
+
+      const options = {
+        physics: {
+          stabilization: true,
+          barnesHut: { gravitationalConstant: -3000, springLength: 120 }
+        },
+        interaction: { hover: true }
+      };
+
+      network = new vis.Network(container, { nodes, edges }, options);
+
+      network.on("click", function (params) {
+        if (params.nodes.length > 0) {
+          showNodeInspector(nodes.get(params.nodes[0]));
+        } else if (params.edges.length > 0) {
+          showEdgeInspector(edges.get(params.edges[0]));
+        } else {
+          closeInspector();
+        }
+      });
+    }
+
+    function highlightSubgraph(activeNodes, activeLinks, rootEntity) {
+      const activeNodeIds = new Set(activeNodes.map(n => n.id));
+      const activeLinkPairs = new Set(activeLinks.map(l => `${l.source}->${l.target}`));
+
+      const nodes = new vis.DataSet(
+        rawGraphData.nodes.map(n => {
+          const isActive = activeNodeIds.has(n.id);
+          const isRoot = n.id.toLowerCase() === (rootEntity || "").toLowerCase();
+          return {
+            id: n.id,
+            label: n.id,
+            color: isRoot 
+              ? { background: "#e11d48", border: "#fda4af" }
+              : isActive 
+                ? { background: "#0284c7", border: "#38bdf8" }
+                : { background: "#1e293b", border: "#334155" },
+            font: { color: isActive ? "#ffffff" : "#475569" },
+            shape: "box",
+            margin: 10,
+            original: n
+          };
+        })
+      );
+
+      const edges = new vis.DataSet(
+        rawGraphData.links.map(l => {
+          const isActive = activeLinkPairs.has(`${l.source}->${l.target}`);
+          return {
+            from: l.source,
+            to: l.target,
+            label: l.relation || "",
+            arrows: "to",
+            color: { color: isActive ? "#38bdf8" : "#1e293b" },
+            font: { color: isActive ? "#cbd5e1" : "transparent" },
+            width: isActive ? 2 : 1,
+            original: l
+          };
+        })
+      );
+
+      network.setData({ nodes, edges });
+      if (rootEntity) network.focus(rootEntity, { scale: 1.2, animation: true });
+    }
+
+    function showNodeInspector(node) {
+      document.getElementById("inspectTitle").innerText = `Entity: ${node.label}`;
+      document.getElementById("inspectContent").innerHTML = `
+        <span class="badge">Node</span>
+        <p><b>ID:</b> ${node.id}</p>
+      `;
+      document.getElementById("inspector").style.display = "block";
+    }
+
+    function showEdgeInspector(edge) {
+      const meta = edge.original;
+      document.getElementById("inspectTitle").innerText = `Relation: ${edge.label}`;
+      document.getElementById("inspectContent").innerHTML = `
+        <span class="badge">Edge (Relation)</span>
+        <p><b>From:</b> ${edge.from}</p>
+        <p><b>To:</b> ${edge.to}</p>
+        <p><b>Source Doc:</b> ${meta.source_doc || "N/A"}</p>
+        <p><b>Evidence:</b> <em>"${meta.evidence || "Extracted via NLP"}"</em></p>
+      `;
+      document.getElementById("inspector").style.display = "block";
+    }
+
+    function closeInspector() {
+      document.getElementById("inspector").style.display = "none";
+    }
+
+    window.onload = fetchWholeGraph;
+  </script>
+</body>
+</html>
