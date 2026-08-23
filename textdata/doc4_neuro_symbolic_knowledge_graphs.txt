@@ -8,3 +8,13 @@ Saudi Aramco extracts crude oil in Saudi Arabia.
 Refineries process crude oil into gasoline.
 Electric vehicles reduce dependence on gasoline.
 Solar panels generate electricity from sunlight.
+Wind turbines harvest kinetic energy from the wind.
+Nuclear reactors undergo fission to produce massive energy.
+France relies heavily on nuclear power generation.
+Geothermal plants extract heat from the Earth's crust.
+Hydrogen fuel cells emit only water vapor.
+Toyota invests heavily in hydrogen fuel cell technology.
+Rivian manufactures electric pickup trucks in Illinois.
+Lithium mining requires significant water resources.
+Grid storage batteries stabilize renewable energy supply.
+Coal power plants release carbon dioxide into the atmosphere.

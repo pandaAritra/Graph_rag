@@ -1,0 +1,12 @@
+- Used DirectoryLoader instead of TextLoader so we can read multiple file extensions at once.
+- Added PyPDFLoader to support reading PDF files alongside standard text files.
+- Switched from SemanticChunker back to RecursiveCharacterTextSplitter because the embedding API calls kept timing out on file uploads.
+- Built two separate graph pipelines (SpaCy and Gemini) so we can directly compare local NLP extraction versus online LLM extraction.
+- Stored graphs as .graphml files and loaded them via NetworkX to avoid the overhead of setting up a heavy graph database like Neo4j.
+- Passed graph_type directly in the API endpoints to allow hot-swapping between the local and online graphs in the UI without reloading.
+- Wrote a custom substring matching script for benchmarking instead of using an LLM to keep evaluations deterministic and cheap.
+- Migrated Gemini SDK calls from `models.generate_content` to `chats.create().send_message()` to align with SDK best practices and suppress Automatic Function Calling warnings when using structured JSON schemas.
+- Offloaded the online graph building process to FastAPI `BackgroundTasks`. This ensures the UI upload completes instantly and doesn't time out, while the LLM chugs away in the background.
+- Refactored the online extraction from a chunk-by-chunk loop into a single giant batch request. By utilizing `gemini-3.5-flash`'s 1-million-token context window, we bypassed the strict 20-requests-per-day free tier quota while maintaining full extraction capabilities.
+- Implemented a Fallback LLM Manager (`llm_manager.py`) with support for Gemini, Groq, and OpenRouter using the `openai` SDK. When one provider fails (e.g. daily quota reached), it automatically cycles to the next model without breaking the pipeline.
+- Implemented a `/status` polling mechanism in the frontend so the UI gracefully updates with the final graph statistics when the background LLM task finishes, rather than leaving the user hanging.

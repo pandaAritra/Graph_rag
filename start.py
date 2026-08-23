@@ -7,6 +7,8 @@ from pathlib import Path
 
 # Inject API key directly into the process environment
 os.environ["GEMINI_API_KEY"] = ""
+os.environ["GROQ_API_KEY"] = "" # Add your Groq API key here
+os.environ["OPENROUTER_API_KEY"] = "" # Add your OpenRouter API key here
 
 ROOT_DIR = Path(__file__).resolve().parent
 BACKEND_DIR = ROOT_DIR / "backend"
@@ -26,7 +28,15 @@ def main():
         cwd=str(ROOT_DIR)
     )
 
-    time.sleep(2)
+    print("Waiting for backend models to load...")
+    import urllib.request
+    while True:
+        try:
+            with urllib.request.urlopen("http://localhost:8000/status", timeout=1):
+                break
+        except Exception:
+            time.sleep(0.5)
+            
     webbrowser.open("http://localhost:3000")
 
     print("\nRunning at http://localhost:3000. Press Ctrl+C to terminate.")

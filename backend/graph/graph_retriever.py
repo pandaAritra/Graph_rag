@@ -64,7 +64,7 @@ class GraphRetriever:
         facts_context = "\n".join(facts) if facts else "No direct relationships found."
 
         system_instruction = (
-            "You are a concise AI assistant answering questions strictly based on the "
+            "You are a concise AI assistant answering questions based on the "
             "provided Knowledge Graph relationships. Keep your answer factual and direct."
         )
 
@@ -76,17 +76,11 @@ Retrieved Knowledge Graph Facts:
 Answer the question based on the retrieved facts above:"""
 
         try:
-            response = self.client.models.generate_content(
-                model="gemini-3.5-flash",
-                contents=user_prompt,
-                config={
-                    "system_instruction": system_instruction,
-                    "temperature": 0.2,
-                }
-            )
-            answer = response.text
+            from .llm_manager import LLMManager
+            llm = LLMManager()
+            answer = llm.generate_text(user_prompt, system_instruction)
         except Exception as e:
-            answer = f"Error calling Gemini API: {str(e)}"
+            answer = f"Error calling LLM APIs: {str(e)}"
 
         return {
             "answer": answer,

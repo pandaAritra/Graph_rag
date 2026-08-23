@@ -1,0 +1,22 @@
+[
+    {"ent1": "Google", "relation": "acquire", "ent2": "DeepMind", "ref_doc": "doc1_transformer_revolution.txt"},
+    {"ent1": "Google", "relation": "introduce", "ent2": "Transformer", "ref_doc": "doc1_transformer_revolution.txt"},
+    {"ent1": "Microsoft", "relation": "invest", "ent2": "OpenAI", "ref_doc": "doc1_transformer_revolution.txt"},
+    {"ent1": "OpenAI", "relation": "buy", "ent2": "GPU", "ref_doc": "doc1_transformer_revolution.txt"},
+    {"ent1": "NASA", "relation": "build", "ent2": "James Webb", "ref_doc": "doc2_deep_learning_foundations.txt"},
+    {"ent1": "SpaceX", "relation": "manufacture", "ent2": "Falcon 9", "ref_doc": "doc2_deep_learning_foundations.txt"},
+    {"ent1": "Elon Musk", "relation": "found", "ent2": "SpaceX", "ref_doc": "doc2_deep_learning_foundations.txt"},
+    {"ent1": "Apollo 11", "relation": "land", "ent2": "Neil Armstrong", "ref_doc": "doc2_deep_learning_foundations.txt"},
+    {"ent1": "Antibiotics", "relation": "kill", "ent2": "bacteria", "ref_doc": "doc3_large_language_models.txt"},
+    {"ent1": "Alexander Fleming", "relation": "discover", "ent2": "Penicillin", "ref_doc": "doc3_large_language_models.txt"},
+    {"ent1": "pancreas", "relation": "produce", "ent2": "Insulin", "ref_doc": "doc3_large_language_models.txt"},
+    {"ent1": "Vaccines", "relation": "stimulate", "ent2": "immune system", "ref_doc": "doc3_large_language_models.txt"},
+    {"ent1": "Tesla", "relation": "manufacture", "ent2": "electric vehicles", "ref_doc": "doc4_neuro_symbolic_knowledge_graphs.txt"},
+    {"ent1": "Panasonic", "relation": "supply", "ent2": "lithium", "ref_doc": "doc4_neuro_symbolic_knowledge_graphs.txt"},
+    {"ent1": "Electric vehicles", "relation": "reduce", "ent2": "gasoline", "ref_doc": "doc4_neuro_symbolic_knowledge_graphs.txt"},
+    {"ent1": "Solar panels", "relation": "generate", "ent2": "electricity", "ref_doc": "doc4_neuro_symbolic_knowledge_graphs.txt"},
+    {"ent1": "Leonardo da Vinci", "relation": "paint", "ent2": "Mona Lisa", "ref_doc": "doc5_ai_hardware_and_compute.txt"},
+    {"ent1": "Michelangelo", "relation": "sculpt", "ent2": "David", "ref_doc": "doc5_ai_hardware_and_compute.txt"},
+    {"ent1": "Johannes Gutenberg", "relation": "invent", "ent2": "printing press", "ref_doc": "doc5_ai_hardware_and_compute.txt"},
+    {"ent1": "Isaac Newton", "relation": "formulate", "ent2": "laws of motion", "ref_doc": "doc5_ai_hardware_and_compute.txt"}
+]

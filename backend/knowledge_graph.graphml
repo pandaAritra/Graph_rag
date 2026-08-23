@@ -7,66 +7,6 @@
   <key id="d1" for="node" attr.name="id" attr.type="string" />
   <key id="d0" for="node" attr.name="label" attr.type="string" />
   <graph edgedefault="directed">
-    <node id="Google">
-      <data key="d0">Entity</data>
-      <data key="d1">Google</data>
-    </node>
-    <node id="London">
-      <data key="d0">Entity</data>
-      <data key="d1">London</data>
-    </node>
-    <node id="researchers">
-      <data key="d0">Entity</data>
-      <data key="d1">researchers</data>
-    </node>
-    <node id="DeepMind">
-      <data key="d0">Entity</data>
-      <data key="d1">DeepMind</data>
-    </node>
-    <node id="champions">
-      <data key="d0">Entity</data>
-      <data key="d1">champions</data>
-    </node>
-    <node id="AlphaGo">
-      <data key="d0">Entity</data>
-      <data key="d1">AlphaGo</data>
-    </node>
-    <node id="Seoul">
-      <data key="d0">Entity</data>
-      <data key="d1">Seoul</data>
-    </node>
-    <node id="Microsoft">
-      <data key="d0">Entity</data>
-      <data key="d1">Microsoft</data>
-    </node>
-    <node id="OpenAI">
-      <data key="d0">Entity</data>
-      <data key="d1">OpenAI</data>
-    </node>
-    <node id="transformers">
-      <data key="d0">Entity</data>
-      <data key="d1">transformers</data>
-    </node>
-    <node id="Copilot">
-      <data key="d0">Entity</data>
-      <data key="d1">Copilot</data>
-    </node>
-    <node id="Meta">
-      <data key="d0">Entity</data>
-      <data key="d1">Meta</data>
-    </node>
-    <node id="research">
-      <data key="d0">Entity</data>
-      <data key="d1">research</data>
-    </node>
-    <node id="Nvidia">
-      <data key="d0">Entity</data>
-      <data key="d1">Nvidia</data>
-    </node>
-    <node id="intelligence">
-      <data key="d0">Entity</data>
-      <data key="d1">intelligence</data>
-    </node>
     <node id="NASA">
       <data key="d0">Entity</data>
       <data key="d1">NASA</data>
@@ -123,6 +63,62 @@
       <data key="d0">Entity</data>
       <data key="d1">images</data>
     </node>
+    <node id="Rovers">
+      <data key="d0">Entity</data>
+      <data key="d1">Rovers</data>
+    </node>
+    <node id="Mars">
+      <data key="d0">Entity</data>
+      <data key="d1">Mars</data>
+    </node>
+    <node id="Rover">
+      <data key="d0">Entity</data>
+      <data key="d1">Rover</data>
+    </node>
+    <node id="Origin">
+      <data key="d0">Entity</data>
+      <data key="d1">Origin</data>
+    </node>
+    <node id="rocket">
+      <data key="d0">Entity</data>
+      <data key="d1">rocket</data>
+    </node>
+    <node id="Bezos">
+      <data key="d0">Entity</data>
+      <data key="d1">Bezos</data>
+    </node>
+    <node id="Washington">
+      <data key="d0">Entity</data>
+      <data key="d1">Washington</data>
+    </node>
+    <node id="Station">
+      <data key="d0">Entity</data>
+      <data key="d1">Station</data>
+    </node>
+    <node id="countries">
+      <data key="d0">Entity</data>
+      <data key="d1">countries</data>
+    </node>
+    <node id="ISS">
+      <data key="d0">Entity</data>
+      <data key="d1">ISS</data>
+    </node>
+    <node id="Voyager">
+      <data key="d0">Entity</data>
+      <data key="d1">Voyager</data>
+    </node>
+    <node id="space">
+      <data key="d0">Entity</data>
+      <data key="d1">space</data>
+    </node>
+    <node id="missions">
+      <data key="d0">Entity</data>
+      <data key="d1">missions</data>
+    </node>
+    <node id="China">
+      <data key="d0">Entity</data>
+      <data key="d1">China</data>
+    </node>
     <node id="Antibiotics">
       <data key="d0">Entity</data>
       <data key="d1">Antibiotics</data>
@@ -142,6 +138,10 @@
     <node id="Fleming">
       <data key="d0">Entity</data>
       <data key="d1">Fleming</data>
+    </node>
+    <node id="London">
+      <data key="d0">Entity</data>
+      <data key="d1">London</data>
     </node>
     <node id="Insulin">
       <data key="d0">Entity</data>
@@ -195,6 +195,54 @@
       <data key="d0">Entity</data>
       <data key="d1">antibodies</data>
     </node>
+    <node id="CRISPR">
+      <data key="d0">Entity</data>
+      <data key="d1">CRISPR</data>
+    </node>
+    <node id="organisms">
+      <data key="d0">Entity</data>
+      <data key="d1">organisms</data>
+    </node>
+    <node id="vaccines">
+      <data key="d0">Entity</data>
+      <data key="d1">vaccines</data>
+    </node>
+    <node id="Pfizer">
+      <data key="d0">Entity</data>
+      <data key="d1">Pfizer</data>
+    </node>
+    <node id="doses">
+      <data key="d0">Entity</data>
+      <data key="d1">doses</data>
+    </node>
+    <node id="genome">
+      <data key="d0">Entity</data>
+      <data key="d1">genome</data>
+    </node>
+    <node id="genes">
+      <data key="d0">Entity</data>
+      <data key="d1">genes</data>
+    </node>
+    <node id="tissues">
+      <data key="d0">Entity</data>
+      <data key="d1">tissues</data>
+    </node>
+    <node id="Aspirin">
+      <data key="d0">Entity</data>
+      <data key="d1">Aspirin</data>
+    </node>
+    <node id="inflammation">
+      <data key="d0">Entity</data>
+      <data key="d1">inflammation</data>
+    </node>
+    <node id="diseases">
+      <data key="d0">Entity</data>
+      <data key="d1">diseases</data>
+    </node>
+    <node id="vessels">
+      <data key="d0">Entity</data>
+      <data key="d1">vessels</data>
+    </node>
     <node id="Tesla">
       <data key="d0">Entity</data>
       <data key="d1">Tesla</data>
@@ -206,10 +254,6 @@
     <node id="CATL">
       <data key="d0">Entity</data>
       <data key="d1">CATL</data>
-    </node>
-    <node id="China">
-      <data key="d0">Entity</data>
-      <data key="d1">China</data>
     </node>
     <node id="BYD">
       <data key="d0">Entity</data>
@@ -246,6 +290,62 @@
     <node id="sunlight">
       <data key="d0">Entity</data>
       <data key="d1">sunlight</data>
+    </node>
+    <node id="reactors">
+      <data key="d0">Entity</data>
+      <data key="d1">reactors</data>
+    </node>
+    <node id="energy">
+      <data key="d0">Entity</data>
+      <data key="d1">energy</data>
+    </node>
+    <node id="France">
+      <data key="d0">Entity</data>
+      <data key="d1">France</data>
+    </node>
+    <node id="generation">
+      <data key="d0">Entity</data>
+      <data key="d1">generation</data>
+    </node>
+    <node id="plants">
+      <data key="d0">Entity</data>
+      <data key="d1">plants</data>
+    </node>
+    <node id="crust">
+      <data key="d0">Entity</data>
+      <data key="d1">crust</data>
+    </node>
+    <node id="vapor">
+      <data key="d0">Entity</data>
+      <data key="d1">vapor</data>
+    </node>
+    <node id="Toyota">
+      <data key="d0">Entity</data>
+      <data key="d1">Toyota</data>
+    </node>
+    <node id="technology">
+      <data key="d0">Entity</data>
+      <data key="d1">technology</data>
+    </node>
+    <node id="mining">
+      <data key="d0">Entity</data>
+      <data key="d1">mining</data>
+    </node>
+    <node id="resources">
+      <data key="d0">Entity</data>
+      <data key="d1">resources</data>
+    </node>
+    <node id="batteries">
+      <data key="d0">Entity</data>
+      <data key="d1">batteries</data>
+    </node>
+    <node id="supply">
+      <data key="d0">Entity</data>
+      <data key="d1">supply</data>
+    </node>
+    <node id="atmosphere">
+      <data key="d0">Entity</data>
+      <data key="d1">atmosphere</data>
     </node>
     <node id="Vinci">
       <data key="d0">Entity</data>
@@ -299,293 +399,509 @@
       <data key="d0">Entity</data>
       <data key="d1">Europe</data>
     </node>
-    <edge source="Google" target="London">
-      <data key="d2">acquire</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">Google acquired DeepMind in London.</data>
-    </edge>
-    <edge source="Google" target="researchers">
-      <data key="d2">develop</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">Google develops TensorFlow for researchers.</data>
-    </edge>
-    <edge source="DeepMind" target="champions">
-      <data key="d2">create</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">DeepMind created AlphaGo to defeat champions.</data>
-    </edge>
-    <edge source="AlphaGo" target="Seoul">
-      <data key="d2">defeat</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">AlphaGo defeated Lee Sedol in Seoul.</data>
-    </edge>
-    <edge source="Microsoft" target="OpenAI">
-      <data key="d2">invest</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">Microsoft invested in OpenAI.</data>
-    </edge>
-    <edge source="Microsoft" target="Copilot">
-      <data key="d2">integrate</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">Microsoft integrates ChatGPT into Copilot.</data>
-    </edge>
-    <edge source="OpenAI" target="transformers">
-      <data key="d2">create</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">OpenAI created ChatGPT using transformers.</data>
-    </edge>
-    <edge source="OpenAI" target="Nvidia">
-      <data key="d2">buy</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">OpenAI buys GPUs from Nvidia.</data>
-    </edge>
-    <edge source="Meta" target="research">
-      <data key="d2">develop</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">Meta developed Llama for open source research.</data>
-    </edge>
-    <edge source="Nvidia" target="intelligence">
-      <data key="d2">produce</data>
-      <data key="d3">doc1_transformer_revolution.txt</data>
-      <data key="d4">doc1_transformer_revolution.txt_chunk_0_e1f97c</data>
-      <data key="d5">Nvidia produces GPUs for artificial intelligence.</data>
-    </edge>
+    <node id="Newton">
+      <data key="d0">Entity</data>
+      <data key="d1">Newton</data>
+    </node>
+    <node id="England">
+      <data key="d0">Entity</data>
+      <data key="d1">England</data>
+    </node>
+    <node id="Einstein">
+      <data key="d0">Entity</data>
+      <data key="d1">Einstein</data>
+    </node>
+    <node id="relativity">
+      <data key="d0">Entity</data>
+      <data key="d1">relativity</data>
+    </node>
+    <node id="Curie">
+      <data key="d0">Entity</data>
+      <data key="d1">Curie</data>
+    </node>
+    <node id="radium">
+      <data key="d0">Entity</data>
+      <data key="d1">radium</data>
+    </node>
+    <node id="Darwin">
+      <data key="d0">Entity</data>
+      <data key="d1">Darwin</data>
+    </node>
+    <node id="Species">
+      <data key="d0">Entity</data>
+      <data key="d1">Species</data>
+    </node>
+    <node id="Revolution">
+      <data key="d0">Entity</data>
+      <data key="d1">Revolution</data>
+    </node>
+    <node id="Britain">
+      <data key="d0">Entity</data>
+      <data key="d1">Britain</data>
+    </node>
+    <node id="engines">
+      <data key="d0">Entity</data>
+      <data key="d1">engines</data>
+    </node>
+    <node id="factories">
+      <data key="d0">Entity</data>
+      <data key="d1">factories</data>
+    </node>
+    <node id="Shakespeare">
+      <data key="d0">Entity</data>
+      <data key="d1">Shakespeare</data>
+    </node>
+    <node id="Gogh">
+      <data key="d0">Entity</data>
+      <data key="d1">Gogh</data>
+    </node>
+    <node id="Empire">
+      <data key="d0">Entity</data>
+      <data key="d1">Empire</data>
+    </node>
+    <node id="networks">
+      <data key="d0">Entity</data>
+      <data key="d1">networks</data>
+    </node>
+    <node id="Greeks">
+      <data key="d0">Entity</data>
+      <data key="d1">Greeks</data>
+    </node>
+    <node id="Athens">
+      <data key="d0">Entity</data>
+      <data key="d1">Athens</data>
+    </node>
     <edge source="NASA" target="Telescope">
       <data key="d2">operate</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
       <data key="d5">NASA operates the Hubble Space Telescope.</data>
     </edge>
     <edge source="NASA" target="program">
       <data key="d2">contract</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">NASA contracted SpaceX for the Artemis program.</data>
     </edge>
     <edge source="Arianespace" target="Guiana">
       <data key="d2">launch</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">Arianespace launched the James Webb Space Telescope from French Guiana.</data>
     </edge>
     <edge source="SpaceX" target="rockets">
       <data key="d2">manufacture</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">SpaceX manufactures Falcon 9 rockets.</data>
     </edge>
     <edge source="SpaceX" target="Texas">
       <data key="d2">develop</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">SpaceX developed the Starship spacecraft in Texas.</data>
+    </edge>
+    <edge source="SpaceX" target="ISS">
+      <data key="d2">launch</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_2_413687</data>
+      <data key="d5">SpaceX launches Crew Dragon to the ISS.</data>
+    </edge>
+    <edge source="rockets" target="missions">
+      <data key="d2">power</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_2_413687</data>
+      <data key="d5">Saturn V rockets powered the Apollo missions.</data>
     </edge>
     <edge source="Musk" target="California">
       <data key="d2">found</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">Elon Musk founded SpaceX in California.</data>
     </edge>
     <edge source="program" target="Moon">
       <data key="d2">target</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">The Artemis program targets the Moon.</data>
     </edge>
     <edge source="Apollo" target="Moon">
       <data key="d2">land</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_0_b58648</data>
       <data key="d5">Apollo 11 landed Neil Armstrong on the Moon.</data>
     </edge>
     <edge source="Hubble" target="images">
       <data key="d2">orbit</data>
       <data key="d3">doc2_deep_learning_foundations.txt</data>
-      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_c788f5</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
       <data key="d5">Hubble orbits Earth to capture deep space images.</data>
+    </edge>
+    <edge source="Rovers" target="Mars">
+      <data key="d2">explore</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
+      <data key="d5">Mars Rovers explore the surface of Mars.</data>
+    </edge>
+    <edge source="Rover" target="Mars">
+      <data key="d2">collect</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
+      <data key="d5">Perseverance Rover collects rock samples on Mars.</data>
+    </edge>
+    <edge source="Origin" target="rocket">
+      <data key="d2">develop</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
+      <data key="d5">Blue Origin develops the New Glenn rocket.</data>
+    </edge>
+    <edge source="Bezos" target="Washington">
+      <data key="d2">found</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
+      <data key="d5">Jeff Bezos founded Blue Origin in Washington.</data>
+    </edge>
+    <edge source="Station" target="countries">
+      <data key="d2">host</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_1_cd581c</data>
+      <data key="d5">The International Space Station hosts astronauts from multiple countries.</data>
+    </edge>
+    <edge source="Voyager" target="space">
+      <data key="d2">cross</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_2_413687</data>
+      <data key="d5">Voyager 1 crossed into interstellar space.</data>
+    </edge>
+    <edge source="China" target="Mars">
+      <data key="d2">land</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">doc2_deep_learning_foundations.txt_chunk_2_413687</data>
+      <data key="d5">China landed the Zhurong rover on Mars.</data>
     </edge>
     <edge source="Antibiotics" target="humans">
       <data key="d2">kill</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Antibiotics kill harmful bacteria in humans.</data>
     </edge>
     <edge source="Penicillin" target="infections">
       <data key="d2">treat</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Penicillin treats bacterial infections.</data>
     </edge>
     <edge source="Fleming" target="London">
       <data key="d2">discover</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Alexander Fleming discovered Penicillin in London.</data>
     </edge>
     <edge source="Insulin" target="blood">
       <data key="d2">regulate</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Insulin regulates glucose levels in blood.</data>
     </edge>
     <edge source="pancreas" target="Insulin">
       <data key="d2">produce</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">The pancreas produces Insulin naturally.</data>
     </edge>
     <edge source="Diabetes" target="time">
       <data key="d2">damage</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Diabetes damages blood vessels over time.</data>
     </edge>
     <edge source="treats" target="diabetes">
       <data key="d2">type</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Metformin treats type 2 diabetes.</data>
     </edge>
     <edge source="Vaccines" target="system">
       <data key="d2">stimulate</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Vaccines stimulate the human immune system.</data>
     </edge>
     <edge source="Antibodies" target="pathogens">
       <data key="d2">neutralize</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_3_d48fad</data>
       <data key="d5">Antibodies neutralize invading pathogens.</data>
     </edge>
     <edge source="cells" target="antibodies">
       <data key="d2">produce</data>
       <data key="d3">doc3_large_language_models.txt</data>
-      <data key="d4">doc3_large_language_models.txt_chunk_2_246b4e</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_4_f1681b</data>
       <data key="d5">White blood cells produce specific antibodies.</data>
+    </edge>
+    <edge source="cells" target="tissues">
+      <data key="d2">transport</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_5_c4044e</data>
+      <data key="d5">Red blood cells transport oxygen to tissues.</data>
+    </edge>
+    <edge source="cells" target="vapor">
+      <data key="d2">emit</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
+      <data key="d5">Hydrogen fuel cells emit only water vapor.</data>
+    </edge>
+    <edge source="CRISPR" target="organisms">
+      <data key="d2">edit</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_4_f1681b</data>
+      <data key="d5">CRISPR edits DNA sequences in living organisms.</data>
+    </edge>
+    <edge source="vaccines" target="infections">
+      <data key="d2">prevent</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_4_f1681b</data>
+      <data key="d5">mRNA vaccines prevent COVID-19 infections.</data>
+    </edge>
+    <edge source="Pfizer" target="doses">
+      <data key="d2">manufacture</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_4_f1681b</data>
+      <data key="d5">Pfizer manufactured millions of mRNA vaccine doses.</data>
+    </edge>
+    <edge source="genome" target="genes">
+      <data key="d2">contain</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_4_f1681b</data>
+      <data key="d5">The human genome contains thousands of genes.</data>
+    </edge>
+    <edge source="Aspirin" target="inflammation">
+      <data key="d2">reduce</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_5_c4044e</data>
+      <data key="d5">Aspirin reduces inflammation and pain.</data>
+    </edge>
+    <edge source="diseases" target="vessels">
+      <data key="d2">affect</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">doc3_large_language_models.txt_chunk_5_c4044e</data>
+      <data key="d5">Cardiovascular diseases affect the heart and blood vessels.</data>
     </edge>
     <edge source="Tesla" target="California">
       <data key="d2">manufacture</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">Tesla manufactures electric vehicles in California.</data>
     </edge>
     <edge source="Tesla" target="Panasonic">
       <data key="d2">build</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">Tesla builds battery packs with Panasonic.</data>
     </edge>
     <edge source="Panasonic" target="Tesla">
       <data key="d2">supply</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">Panasonic supplies lithium cells to Tesla.</data>
     </edge>
     <edge source="CATL" target="China">
       <data key="d2">produce</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">CATL produces lithium batteries in China.</data>
     </edge>
     <edge source="BYD" target="buses">
       <data key="d2">manufacture</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">BYD manufactures electric buses and batteries.</data>
     </edge>
     <edge source="BYD" target="markets">
       <data key="d2">compete</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">BYD competes with Tesla in global markets.</data>
     </edge>
     <edge source="Aramco" target="Arabia">
       <data key="d2">extract</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_6_ea9952</data>
       <data key="d5">Saudi Aramco extracts crude oil in Saudi Arabia.</data>
     </edge>
     <edge source="vehicles" target="gasoline">
       <data key="d2">reduce</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
       <data key="d5">Electric vehicles reduce dependence on gasoline.</data>
     </edge>
     <edge source="panels" target="sunlight">
       <data key="d2">generate</data>
       <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
-      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_3_b57271</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
       <data key="d5">Solar panels generate electricity from sunlight.</data>
+    </edge>
+    <edge source="reactors" target="energy">
+      <data key="d2">undergo</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
+      <data key="d5">Nuclear reactors undergo fission to produce massive energy.</data>
+    </edge>
+    <edge source="France" target="generation">
+      <data key="d2">rely</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
+      <data key="d5">France relies heavily on nuclear power generation.</data>
+    </edge>
+    <edge source="plants" target="crust">
+      <data key="d2">extract</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
+      <data key="d5">Geothermal plants extract heat from the Earth's crust.</data>
+    </edge>
+    <edge source="plants" target="atmosphere">
+      <data key="d2">release</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_8_f7267c</data>
+      <data key="d5">Coal power plants release carbon dioxide into the atmosphere.</data>
+    </edge>
+    <edge source="Toyota" target="technology">
+      <data key="d2">invest</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_7_dad861</data>
+      <data key="d5">Toyota invests heavily in hydrogen fuel cell technology.</data>
+    </edge>
+    <edge source="mining" target="resources">
+      <data key="d2">require</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_8_f7267c</data>
+      <data key="d5">Lithium mining requires significant water resources.</data>
+    </edge>
+    <edge source="batteries" target="supply">
+      <data key="d2">stabilize</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">doc4_neuro_symbolic_knowledge_graphs.txt_chunk_8_f7267c</data>
+      <data key="d5">Grid storage batteries stabilize renewable energy supply.</data>
     </edge>
     <edge source="Vinci" target="Florence">
       <data key="d2">paint</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Leonardo da Vinci painted the Mona Lisa in Florence.</data>
     </edge>
     <edge source="Vinci" target="Italy">
       <data key="d2">design</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Leonardo da Vinci designed flying machines in Italy.</data>
     </edge>
     <edge source="Florence" target="artists">
       <data key="d2">produce</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Florence produced Renaissance artists and scholars.</data>
     </edge>
     <edge source="Michelangelo" target="Florence">
       <data key="d2">sculpt</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Michelangelo sculpted David in Florence.</data>
     </edge>
     <edge source="Michelangelo" target="Rome">
       <data key="d2">paint</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Michelangelo painted the Sistine Chapel ceiling in Rome.</data>
     </edge>
     <edge source="family" target="Vinci">
       <data key="d2">sponsor</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">The Medici family sponsored Leonardo da Vinci and Michelangelo.</data>
     </edge>
     <edge source="Galilei" target="telescopes">
       <data key="d2">observe</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Galileo Galilei observed Jupiter with telescopes.</data>
     </edge>
     <edge source="Galilei" target="Italy">
       <data key="d2">support</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_4_7e5ca1</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_9_415115</data>
       <data key="d5">Galileo Galilei supported Copernican theories in Italy.</data>
     </edge>
     <edge source="Gutenberg" target="Germany">
       <data key="d2">invent</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_5_fbd871</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
       <data key="d5">Johannes Gutenberg invented the movable type printing press in Germany.</data>
     </edge>
     <edge source="presses" target="Europe">
       <data key="d2">publish</data>
       <data key="d3">doc5_ai_hardware_and_compute.txt</data>
-      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_5_fbd871</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
       <data key="d5">Printing presses published scientific discoveries across Europe.</data>
+    </edge>
+    <edge source="Newton" target="England">
+      <data key="d2">formulate</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
+      <data key="d5">Isaac Newton formulated the laws of motion in England.</data>
+    </edge>
+    <edge source="Einstein" target="relativity">
+      <data key="d2">publish</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
+      <data key="d5">Albert Einstein published the theory of relativity.</data>
+    </edge>
+    <edge source="Curie" target="radium">
+      <data key="d2">discover</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
+      <data key="d5">Marie Curie discovered radium and polonium.</data>
+    </edge>
+    <edge source="Darwin" target="Species">
+      <data key="d2">write</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
+      <data key="d5">Charles Darwin wrote On the Origin of Species.</data>
+    </edge>
+    <edge source="Revolution" target="Britain">
+      <data key="d2">start</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_10_43cf79</data>
+      <data key="d5">The Industrial Revolution started in Great Britain.</data>
+    </edge>
+    <edge source="engines" target="factories">
+      <data key="d2">power</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_11_2d8f99</data>
+      <data key="d5">Steam engines powered early industrial factories.</data>
+    </edge>
+    <edge source="Shakespeare" target="London">
+      <data key="d2">write</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_11_2d8f99</data>
+      <data key="d5">William Shakespeare wrote Hamlet in London.</data>
+    </edge>
+    <edge source="Gogh" target="France">
+      <data key="d2">paint</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_11_2d8f99</data>
+      <data key="d5">Vincent van Gogh painted The Starry Night in France.</data>
+    </edge>
+    <edge source="Empire" target="networks">
+      <data key="d2">build</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_11_2d8f99</data>
+      <data key="d5">The Roman Empire built extensive road networks.</data>
+    </edge>
+    <edge source="Greeks" target="Athens">
+      <data key="d2">develop</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">doc5_ai_hardware_and_compute.txt_chunk_11_2d8f99</data>
+      <data key="d5">Ancient Greeks developed early democratic systems in Athens.</data>
     </edge>
   </graph>
 </graphml>

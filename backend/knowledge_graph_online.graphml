@@ -1,0 +1,1059 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d4" for="edge" attr.name="chunk_id" attr.type="string" />
+  <key id="d3" for="edge" attr.name="source_doc" attr.type="string" />
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="id" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="NASA">
+      <data key="d0">Entity</data>
+      <data key="d1">NASA</data>
+    </node>
+    <node id="James Webb Space Telescope">
+      <data key="d0">Entity</data>
+      <data key="d1">James Webb Space Telescope</data>
+    </node>
+    <node id="Arianespace">
+      <data key="d0">Entity</data>
+      <data key="d1">Arianespace</data>
+    </node>
+    <node id="SpaceX">
+      <data key="d0">Entity</data>
+      <data key="d1">SpaceX</data>
+    </node>
+    <node id="Falcon 9 rockets">
+      <data key="d0">Entity</data>
+      <data key="d1">Falcon 9 rockets</data>
+    </node>
+    <node id="Starship spacecraft">
+      <data key="d0">Entity</data>
+      <data key="d1">Starship spacecraft</data>
+    </node>
+    <node id="Elon Musk">
+      <data key="d0">Entity</data>
+      <data key="d1">Elon Musk</data>
+    </node>
+    <node id="Artemis program">
+      <data key="d0">Entity</data>
+      <data key="d1">Artemis program</data>
+    </node>
+    <node id="Moon">
+      <data key="d0">Entity</data>
+      <data key="d1">Moon</data>
+    </node>
+    <node id="Apollo 11">
+      <data key="d0">Entity</data>
+      <data key="d1">Apollo 11</data>
+    </node>
+    <node id="Neil Armstrong">
+      <data key="d0">Entity</data>
+      <data key="d1">Neil Armstrong</data>
+    </node>
+    <node id="Hubble Space Telescope">
+      <data key="d0">Entity</data>
+      <data key="d1">Hubble Space Telescope</data>
+    </node>
+    <node id="Hubble">
+      <data key="d0">Entity</data>
+      <data key="d1">Hubble</data>
+    </node>
+    <node id="Earth">
+      <data key="d0">Entity</data>
+      <data key="d1">Earth</data>
+    </node>
+    <node id="European Space Agency">
+      <data key="d0">Entity</data>
+      <data key="d1">European Space Agency</data>
+    </node>
+    <node id="Mars Rovers">
+      <data key="d0">Entity</data>
+      <data key="d1">Mars Rovers</data>
+    </node>
+    <node id="surface of Mars">
+      <data key="d0">Entity</data>
+      <data key="d1">surface of Mars</data>
+    </node>
+    <node id="Perseverance Rover">
+      <data key="d0">Entity</data>
+      <data key="d1">Perseverance Rover</data>
+    </node>
+    <node id="rock samples">
+      <data key="d0">Entity</data>
+      <data key="d1">rock samples</data>
+    </node>
+    <node id="Blue Origin">
+      <data key="d0">Entity</data>
+      <data key="d1">Blue Origin</data>
+    </node>
+    <node id="New Glenn rocket">
+      <data key="d0">Entity</data>
+      <data key="d1">New Glenn rocket</data>
+    </node>
+    <node id="Jeff Bezos">
+      <data key="d0">Entity</data>
+      <data key="d1">Jeff Bezos</data>
+    </node>
+    <node id="International Space Station">
+      <data key="d0">Entity</data>
+      <data key="d1">International Space Station</data>
+    </node>
+    <node id="astronauts">
+      <data key="d0">Entity</data>
+      <data key="d1">astronauts</data>
+    </node>
+    <node id="Crew Dragon">
+      <data key="d0">Entity</data>
+      <data key="d1">Crew Dragon</data>
+    </node>
+    <node id="Voyager 1">
+      <data key="d0">Entity</data>
+      <data key="d1">Voyager 1</data>
+    </node>
+    <node id="interstellar space">
+      <data key="d0">Entity</data>
+      <data key="d1">interstellar space</data>
+    </node>
+    <node id="Saturn V rockets">
+      <data key="d0">Entity</data>
+      <data key="d1">Saturn V rockets</data>
+    </node>
+    <node id="Apollo missions">
+      <data key="d0">Entity</data>
+      <data key="d1">Apollo missions</data>
+    </node>
+    <node id="China">
+      <data key="d0">Entity</data>
+      <data key="d1">China</data>
+    </node>
+    <node id="Zhurong rover">
+      <data key="d0">Entity</data>
+      <data key="d1">Zhurong rover</data>
+    </node>
+    <node id="Antibiotics">
+      <data key="d0">Entity</data>
+      <data key="d1">Antibiotics</data>
+    </node>
+    <node id="harmful bacteria">
+      <data key="d0">Entity</data>
+      <data key="d1">harmful bacteria</data>
+    </node>
+    <node id="Penicillin">
+      <data key="d0">Entity</data>
+      <data key="d1">Penicillin</data>
+    </node>
+    <node id="bacterial infections">
+      <data key="d0">Entity</data>
+      <data key="d1">bacterial infections</data>
+    </node>
+    <node id="Alexander Fleming">
+      <data key="d0">Entity</data>
+      <data key="d1">Alexander Fleming</data>
+    </node>
+    <node id="Insulin">
+      <data key="d0">Entity</data>
+      <data key="d1">Insulin</data>
+    </node>
+    <node id="glucose levels">
+      <data key="d0">Entity</data>
+      <data key="d1">glucose levels</data>
+    </node>
+    <node id="pancreas">
+      <data key="d0">Entity</data>
+      <data key="d1">pancreas</data>
+    </node>
+    <node id="Diabetes">
+      <data key="d0">Entity</data>
+      <data key="d1">Diabetes</data>
+    </node>
+    <node id="blood vessels">
+      <data key="d0">Entity</data>
+      <data key="d1">blood vessels</data>
+    </node>
+    <node id="Metformin">
+      <data key="d0">Entity</data>
+      <data key="d1">Metformin</data>
+    </node>
+    <node id="type 2 diabetes">
+      <data key="d0">Entity</data>
+      <data key="d1">type 2 diabetes</data>
+    </node>
+    <node id="Vaccines">
+      <data key="d0">Entity</data>
+      <data key="d1">Vaccines</data>
+    </node>
+    <node id="human immune system">
+      <data key="d0">Entity</data>
+      <data key="d1">human immune system</data>
+    </node>
+    <node id="Antibodies">
+      <data key="d0">Entity</data>
+      <data key="d1">Antibodies</data>
+    </node>
+    <node id="invading pathogens">
+      <data key="d0">Entity</data>
+      <data key="d1">invading pathogens</data>
+    </node>
+    <node id="White blood cells">
+      <data key="d0">Entity</data>
+      <data key="d1">White blood cells</data>
+    </node>
+    <node id="specific antibodies">
+      <data key="d0">Entity</data>
+      <data key="d1">specific antibodies</data>
+    </node>
+    <node id="CRISPR">
+      <data key="d0">Entity</data>
+      <data key="d1">CRISPR</data>
+    </node>
+    <node id="DNA sequences">
+      <data key="d0">Entity</data>
+      <data key="d1">DNA sequences</data>
+    </node>
+    <node id="Jennifer Doudna">
+      <data key="d0">Entity</data>
+      <data key="d1">Jennifer Doudna</data>
+    </node>
+    <node id="CRISPR technology">
+      <data key="d0">Entity</data>
+      <data key="d1">CRISPR technology</data>
+    </node>
+    <node id="mRNA vaccines">
+      <data key="d0">Entity</data>
+      <data key="d1">mRNA vaccines</data>
+    </node>
+    <node id="COVID-19 infections">
+      <data key="d0">Entity</data>
+      <data key="d1">COVID-19 infections</data>
+    </node>
+    <node id="Pfizer">
+      <data key="d0">Entity</data>
+      <data key="d1">Pfizer</data>
+    </node>
+    <node id="mRNA vaccine doses">
+      <data key="d0">Entity</data>
+      <data key="d1">mRNA vaccine doses</data>
+    </node>
+    <node id="Chemotherapy">
+      <data key="d0">Entity</data>
+      <data key="d1">Chemotherapy</data>
+    </node>
+    <node id="cancer cells">
+      <data key="d0">Entity</data>
+      <data key="d1">cancer cells</data>
+    </node>
+    <node id="human genome">
+      <data key="d0">Entity</data>
+      <data key="d1">human genome</data>
+    </node>
+    <node id="thousands of genes">
+      <data key="d0">Entity</data>
+      <data key="d1">thousands of genes</data>
+    </node>
+    <node id="Viruses">
+      <data key="d0">Entity</data>
+      <data key="d1">Viruses</data>
+    </node>
+    <node id="host cells">
+      <data key="d0">Entity</data>
+      <data key="d1">host cells</data>
+    </node>
+    <node id="Red blood cells">
+      <data key="d0">Entity</data>
+      <data key="d1">Red blood cells</data>
+    </node>
+    <node id="oxygen">
+      <data key="d0">Entity</data>
+      <data key="d1">oxygen</data>
+    </node>
+    <node id="Aspirin">
+      <data key="d0">Entity</data>
+      <data key="d1">Aspirin</data>
+    </node>
+    <node id="inflammation and pain">
+      <data key="d0">Entity</data>
+      <data key="d1">inflammation and pain</data>
+    </node>
+    <node id="Cardiovascular diseases">
+      <data key="d0">Entity</data>
+      <data key="d1">Cardiovascular diseases</data>
+    </node>
+    <node id="heart and blood vessels">
+      <data key="d0">Entity</data>
+      <data key="d1">heart and blood vessels</data>
+    </node>
+    <node id="Tesla">
+      <data key="d0">Entity</data>
+      <data key="d1">Tesla</data>
+    </node>
+    <node id="electric vehicles">
+      <data key="d0">Entity</data>
+      <data key="d1">electric vehicles</data>
+    </node>
+    <node id="battery packs">
+      <data key="d0">Entity</data>
+      <data key="d1">battery packs</data>
+    </node>
+    <node id="Panasonic">
+      <data key="d0">Entity</data>
+      <data key="d1">Panasonic</data>
+    </node>
+    <node id="lithium cells">
+      <data key="d0">Entity</data>
+      <data key="d1">lithium cells</data>
+    </node>
+    <node id="CATL">
+      <data key="d0">Entity</data>
+      <data key="d1">CATL</data>
+    </node>
+    <node id="lithium batteries">
+      <data key="d0">Entity</data>
+      <data key="d1">lithium batteries</data>
+    </node>
+    <node id="BYD">
+      <data key="d0">Entity</data>
+      <data key="d1">BYD</data>
+    </node>
+    <node id="electric buses and batteries">
+      <data key="d0">Entity</data>
+      <data key="d1">electric buses and batteries</data>
+    </node>
+    <node id="Saudi Aramco">
+      <data key="d0">Entity</data>
+      <data key="d1">Saudi Aramco</data>
+    </node>
+    <node id="crude oil">
+      <data key="d0">Entity</data>
+      <data key="d1">crude oil</data>
+    </node>
+    <node id="Refineries">
+      <data key="d0">Entity</data>
+      <data key="d1">Refineries</data>
+    </node>
+    <node id="Electric vehicles">
+      <data key="d0">Entity</data>
+      <data key="d1">Electric vehicles</data>
+    </node>
+    <node id="dependence on gasoline">
+      <data key="d0">Entity</data>
+      <data key="d1">dependence on gasoline</data>
+    </node>
+    <node id="Solar panels">
+      <data key="d0">Entity</data>
+      <data key="d1">Solar panels</data>
+    </node>
+    <node id="electricity">
+      <data key="d0">Entity</data>
+      <data key="d1">electricity</data>
+    </node>
+    <node id="Wind turbines">
+      <data key="d0">Entity</data>
+      <data key="d1">Wind turbines</data>
+    </node>
+    <node id="kinetic energy">
+      <data key="d0">Entity</data>
+      <data key="d1">kinetic energy</data>
+    </node>
+    <node id="Nuclear reactors">
+      <data key="d0">Entity</data>
+      <data key="d1">Nuclear reactors</data>
+    </node>
+    <node id="fission">
+      <data key="d0">Entity</data>
+      <data key="d1">fission</data>
+    </node>
+    <node id="France">
+      <data key="d0">Entity</data>
+      <data key="d1">France</data>
+    </node>
+    <node id="nuclear power generation">
+      <data key="d0">Entity</data>
+      <data key="d1">nuclear power generation</data>
+    </node>
+    <node id="Geothermal plants">
+      <data key="d0">Entity</data>
+      <data key="d1">Geothermal plants</data>
+    </node>
+    <node id="heat">
+      <data key="d0">Entity</data>
+      <data key="d1">heat</data>
+    </node>
+    <node id="Hydrogen fuel cells">
+      <data key="d0">Entity</data>
+      <data key="d1">Hydrogen fuel cells</data>
+    </node>
+    <node id="water vapor">
+      <data key="d0">Entity</data>
+      <data key="d1">water vapor</data>
+    </node>
+    <node id="Toyota">
+      <data key="d0">Entity</data>
+      <data key="d1">Toyota</data>
+    </node>
+    <node id="hydrogen fuel cell technology">
+      <data key="d0">Entity</data>
+      <data key="d1">hydrogen fuel cell technology</data>
+    </node>
+    <node id="Rivian">
+      <data key="d0">Entity</data>
+      <data key="d1">Rivian</data>
+    </node>
+    <node id="electric pickup trucks">
+      <data key="d0">Entity</data>
+      <data key="d1">electric pickup trucks</data>
+    </node>
+    <node id="Lithium mining">
+      <data key="d0">Entity</data>
+      <data key="d1">Lithium mining</data>
+    </node>
+    <node id="significant water resources">
+      <data key="d0">Entity</data>
+      <data key="d1">significant water resources</data>
+    </node>
+    <node id="Grid storage batteries">
+      <data key="d0">Entity</data>
+      <data key="d1">Grid storage batteries</data>
+    </node>
+    <node id="renewable energy supply">
+      <data key="d0">Entity</data>
+      <data key="d1">renewable energy supply</data>
+    </node>
+    <node id="Coal power plants">
+      <data key="d0">Entity</data>
+      <data key="d1">Coal power plants</data>
+    </node>
+    <node id="carbon dioxide">
+      <data key="d0">Entity</data>
+      <data key="d1">carbon dioxide</data>
+    </node>
+    <node id="Leonardo da Vinci">
+      <data key="d0">Entity</data>
+      <data key="d1">Leonardo da Vinci</data>
+    </node>
+    <node id="Mona Lisa">
+      <data key="d0">Entity</data>
+      <data key="d1">Mona Lisa</data>
+    </node>
+    <node id="flying machines">
+      <data key="d0">Entity</data>
+      <data key="d1">flying machines</data>
+    </node>
+    <node id="Michelangelo">
+      <data key="d0">Entity</data>
+      <data key="d1">Michelangelo</data>
+    </node>
+    <node id="David">
+      <data key="d0">Entity</data>
+      <data key="d1">David</data>
+    </node>
+    <node id="Sistine Chapel ceiling">
+      <data key="d0">Entity</data>
+      <data key="d1">Sistine Chapel ceiling</data>
+    </node>
+    <node id="Medici family">
+      <data key="d0">Entity</data>
+      <data key="d1">Medici family</data>
+    </node>
+    <node id="Leonardo da Vinci and Michelangelo">
+      <data key="d0">Entity</data>
+      <data key="d1">Leonardo da Vinci and Michelangelo</data>
+    </node>
+    <node id="Florence">
+      <data key="d0">Entity</data>
+      <data key="d1">Florence</data>
+    </node>
+    <node id="Renaissance artists and scholars">
+      <data key="d0">Entity</data>
+      <data key="d1">Renaissance artists and scholars</data>
+    </node>
+    <node id="Galileo Galilei">
+      <data key="d0">Entity</data>
+      <data key="d1">Galileo Galilei</data>
+    </node>
+    <node id="Jupiter">
+      <data key="d0">Entity</data>
+      <data key="d1">Jupiter</data>
+    </node>
+    <node id="Copernican theories">
+      <data key="d0">Entity</data>
+      <data key="d1">Copernican theories</data>
+    </node>
+    <node id="Johannes Gutenberg">
+      <data key="d0">Entity</data>
+      <data key="d1">Johannes Gutenberg</data>
+    </node>
+    <node id="movable type printing press">
+      <data key="d0">Entity</data>
+      <data key="d1">movable type printing press</data>
+    </node>
+    <node id="Printing presses">
+      <data key="d0">Entity</data>
+      <data key="d1">Printing presses</data>
+    </node>
+    <node id="scientific discoveries">
+      <data key="d0">Entity</data>
+      <data key="d1">scientific discoveries</data>
+    </node>
+    <node id="Isaac Newton">
+      <data key="d0">Entity</data>
+      <data key="d1">Isaac Newton</data>
+    </node>
+    <node id="laws of motion">
+      <data key="d0">Entity</data>
+      <data key="d1">laws of motion</data>
+    </node>
+    <node id="Albert Einstein">
+      <data key="d0">Entity</data>
+      <data key="d1">Albert Einstein</data>
+    </node>
+    <node id="theory of relativity">
+      <data key="d0">Entity</data>
+      <data key="d1">theory of relativity</data>
+    </node>
+    <node id="Marie Curie">
+      <data key="d0">Entity</data>
+      <data key="d1">Marie Curie</data>
+    </node>
+    <node id="radium and polonium">
+      <data key="d0">Entity</data>
+      <data key="d1">radium and polonium</data>
+    </node>
+    <node id="Charles Darwin">
+      <data key="d0">Entity</data>
+      <data key="d1">Charles Darwin</data>
+    </node>
+    <node id="On the Origin of Species">
+      <data key="d0">Entity</data>
+      <data key="d1">On the Origin of Species</data>
+    </node>
+    <node id="Industrial Revolution">
+      <data key="d0">Entity</data>
+      <data key="d1">Industrial Revolution</data>
+    </node>
+    <node id="Great Britain">
+      <data key="d0">Entity</data>
+      <data key="d1">Great Britain</data>
+    </node>
+    <node id="Steam engines">
+      <data key="d0">Entity</data>
+      <data key="d1">Steam engines</data>
+    </node>
+    <node id="early industrial factories">
+      <data key="d0">Entity</data>
+      <data key="d1">early industrial factories</data>
+    </node>
+    <node id="William Shakespeare">
+      <data key="d0">Entity</data>
+      <data key="d1">William Shakespeare</data>
+    </node>
+    <node id="Hamlet">
+      <data key="d0">Entity</data>
+      <data key="d1">Hamlet</data>
+    </node>
+    <node id="Vincent van Gogh">
+      <data key="d0">Entity</data>
+      <data key="d1">Vincent van Gogh</data>
+    </node>
+    <node id="The Starry Night">
+      <data key="d0">Entity</data>
+      <data key="d1">The Starry Night</data>
+    </node>
+    <node id="Roman Empire">
+      <data key="d0">Entity</data>
+      <data key="d1">Roman Empire</data>
+    </node>
+    <node id="extensive road networks">
+      <data key="d0">Entity</data>
+      <data key="d1">extensive road networks</data>
+    </node>
+    <node id="Ancient Greeks">
+      <data key="d0">Entity</data>
+      <data key="d1">Ancient Greeks</data>
+    </node>
+    <node id="early democratic systems">
+      <data key="d0">Entity</data>
+      <data key="d1">early democratic systems</data>
+    </node>
+    <edge source="NASA" target="James Webb Space Telescope">
+      <data key="d2">built</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">NASA built the James Webb Space Telescope.</data>
+    </edge>
+    <edge source="NASA" target="SpaceX">
+      <data key="d2">contracted</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">NASA contracted SpaceX for the Artemis program.</data>
+    </edge>
+    <edge source="NASA" target="Hubble Space Telescope">
+      <data key="d2">operates</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">NASA operates the Hubble Space Telescope.</data>
+    </edge>
+    <edge source="Arianespace" target="James Webb Space Telescope">
+      <data key="d2">launched</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Arianespace launched the James Webb Space Telescope from French Guiana.</data>
+    </edge>
+    <edge source="SpaceX" target="Falcon 9 rockets">
+      <data key="d2">manufactures</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">SpaceX manufactures Falcon 9 rockets.</data>
+    </edge>
+    <edge source="SpaceX" target="Starship spacecraft">
+      <data key="d2">developed</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">SpaceX developed the Starship spacecraft in Texas.</data>
+    </edge>
+    <edge source="SpaceX" target="Crew Dragon">
+      <data key="d2">launches</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">SpaceX launches Crew Dragon to the ISS.</data>
+    </edge>
+    <edge source="Elon Musk" target="SpaceX">
+      <data key="d2">founded</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Elon Musk founded SpaceX in California.</data>
+    </edge>
+    <edge source="Artemis program" target="Moon">
+      <data key="d2">targets</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The Artemis program targets the Moon.</data>
+    </edge>
+    <edge source="Apollo 11" target="Neil Armstrong">
+      <data key="d2">landed</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Apollo 11 landed Neil Armstrong on the Moon.</data>
+    </edge>
+    <edge source="Hubble" target="Earth">
+      <data key="d2">orbits</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Hubble orbits Earth to capture deep space images.</data>
+    </edge>
+    <edge source="European Space Agency" target="NASA">
+      <data key="d2">partnered with</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The European Space Agency partnered with NASA on Webb.</data>
+    </edge>
+    <edge source="Mars Rovers" target="surface of Mars">
+      <data key="d2">explore</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Mars Rovers explore the surface of Mars.</data>
+    </edge>
+    <edge source="Perseverance Rover" target="rock samples">
+      <data key="d2">collects</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Perseverance Rover collects rock samples on Mars.</data>
+    </edge>
+    <edge source="Blue Origin" target="New Glenn rocket">
+      <data key="d2">develops</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Blue Origin develops the New Glenn rocket.</data>
+    </edge>
+    <edge source="Jeff Bezos" target="Blue Origin">
+      <data key="d2">founded</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Jeff Bezos founded Blue Origin in Washington.</data>
+    </edge>
+    <edge source="International Space Station" target="astronauts">
+      <data key="d2">hosts</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The International Space Station hosts astronauts from multiple countries.</data>
+    </edge>
+    <edge source="Voyager 1" target="interstellar space">
+      <data key="d2">crossed into</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Voyager 1 crossed into interstellar space.</data>
+    </edge>
+    <edge source="Saturn V rockets" target="Apollo missions">
+      <data key="d2">powered</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Saturn V rockets powered the Apollo missions.</data>
+    </edge>
+    <edge source="China" target="Zhurong rover">
+      <data key="d2">landed</data>
+      <data key="d3">doc2_deep_learning_foundations.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">China landed the Zhurong rover on Mars.</data>
+    </edge>
+    <edge source="Antibiotics" target="harmful bacteria">
+      <data key="d2">kill</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Antibiotics kill harmful bacteria in humans.</data>
+    </edge>
+    <edge source="Penicillin" target="bacterial infections">
+      <data key="d2">treats</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Penicillin treats bacterial infections.</data>
+    </edge>
+    <edge source="Alexander Fleming" target="Penicillin">
+      <data key="d2">discovered</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Alexander Fleming discovered Penicillin in London.</data>
+    </edge>
+    <edge source="Insulin" target="glucose levels">
+      <data key="d2">regulates</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Insulin regulates glucose levels in blood.</data>
+    </edge>
+    <edge source="pancreas" target="Insulin">
+      <data key="d2">produces</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The pancreas produces Insulin naturally.</data>
+    </edge>
+    <edge source="Diabetes" target="blood vessels">
+      <data key="d2">damages</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Diabetes damages blood vessels over time.</data>
+    </edge>
+    <edge source="Metformin" target="type 2 diabetes">
+      <data key="d2">treats</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Metformin treats type 2 diabetes.</data>
+    </edge>
+    <edge source="Vaccines" target="human immune system">
+      <data key="d2">stimulate</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Vaccines stimulate the human immune system.</data>
+    </edge>
+    <edge source="Antibodies" target="invading pathogens">
+      <data key="d2">neutralize</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Antibodies neutralize invading pathogens.</data>
+    </edge>
+    <edge source="White blood cells" target="specific antibodies">
+      <data key="d2">produce</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">White blood cells produce specific antibodies.</data>
+    </edge>
+    <edge source="CRISPR" target="DNA sequences">
+      <data key="d2">edits</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">CRISPR edits DNA sequences in living organisms.</data>
+    </edge>
+    <edge source="Jennifer Doudna" target="CRISPR technology">
+      <data key="d2">co-invented</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Jennifer Doudna co-invented CRISPR technology.</data>
+    </edge>
+    <edge source="mRNA vaccines" target="COVID-19 infections">
+      <data key="d2">prevent</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">mRNA vaccines prevent COVID-19 infections.</data>
+    </edge>
+    <edge source="Pfizer" target="mRNA vaccine doses">
+      <data key="d2">manufactured</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Pfizer manufactured millions of mRNA vaccine doses.</data>
+    </edge>
+    <edge source="Chemotherapy" target="cancer cells">
+      <data key="d2">targets</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Chemotherapy targets rapidly dividing cancer cells.</data>
+    </edge>
+    <edge source="human genome" target="thousands of genes">
+      <data key="d2">contains</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The human genome contains thousands of genes.</data>
+    </edge>
+    <edge source="Viruses" target="host cells">
+      <data key="d2">hijack</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Viruses hijack host cells to replicate.</data>
+    </edge>
+    <edge source="Red blood cells" target="oxygen">
+      <data key="d2">transport</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Red blood cells transport oxygen to tissues.</data>
+    </edge>
+    <edge source="Aspirin" target="inflammation and pain">
+      <data key="d2">reduces</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Aspirin reduces inflammation and pain.</data>
+    </edge>
+    <edge source="Cardiovascular diseases" target="heart and blood vessels">
+      <data key="d2">affect</data>
+      <data key="d3">doc3_large_language_models.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Cardiovascular diseases affect the heart and blood vessels.</data>
+    </edge>
+    <edge source="Tesla" target="electric vehicles">
+      <data key="d2">manufactures</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Tesla manufactures electric vehicles in California.</data>
+    </edge>
+    <edge source="Tesla" target="battery packs">
+      <data key="d2">builds</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Tesla builds battery packs with Panasonic.</data>
+    </edge>
+    <edge source="Panasonic" target="lithium cells">
+      <data key="d2">supplies</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Panasonic supplies lithium cells to Tesla.</data>
+    </edge>
+    <edge source="CATL" target="lithium batteries">
+      <data key="d2">produces</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">CATL produces lithium batteries in China.</data>
+    </edge>
+    <edge source="BYD" target="electric buses and batteries">
+      <data key="d2">manufactures</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">BYD manufactures electric buses and batteries.</data>
+    </edge>
+    <edge source="BYD" target="Tesla">
+      <data key="d2">competes with</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">BYD competes with Tesla in global markets.</data>
+    </edge>
+    <edge source="Saudi Aramco" target="crude oil">
+      <data key="d2">extracts</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Saudi Aramco extracts crude oil in Saudi Arabia.</data>
+    </edge>
+    <edge source="Refineries" target="crude oil">
+      <data key="d2">process</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Refineries process crude oil into gasoline.</data>
+    </edge>
+    <edge source="Electric vehicles" target="dependence on gasoline">
+      <data key="d2">reduce</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Electric vehicles reduce dependence on gasoline.</data>
+    </edge>
+    <edge source="Solar panels" target="electricity">
+      <data key="d2">generate</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Solar panels generate electricity from sunlight.</data>
+    </edge>
+    <edge source="Wind turbines" target="kinetic energy">
+      <data key="d2">harvest</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Wind turbines harvest kinetic energy from the wind.</data>
+    </edge>
+    <edge source="Nuclear reactors" target="fission">
+      <data key="d2">undergo</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Nuclear reactors undergo fission to produce massive energy.</data>
+    </edge>
+    <edge source="France" target="nuclear power generation">
+      <data key="d2">relies heavily on</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">France relies heavily on nuclear power generation.</data>
+    </edge>
+    <edge source="Geothermal plants" target="heat">
+      <data key="d2">extract</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Geothermal plants extract heat from the Earth's crust.</data>
+    </edge>
+    <edge source="Hydrogen fuel cells" target="water vapor">
+      <data key="d2">emit</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Hydrogen fuel cells emit only water vapor.</data>
+    </edge>
+    <edge source="Toyota" target="hydrogen fuel cell technology">
+      <data key="d2">invests heavily in</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Toyota invests heavily in hydrogen fuel cell technology.</data>
+    </edge>
+    <edge source="Rivian" target="electric pickup trucks">
+      <data key="d2">manufactures</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Rivian manufactures electric pickup trucks in Illinois.</data>
+    </edge>
+    <edge source="Lithium mining" target="significant water resources">
+      <data key="d2">requires</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Lithium mining requires significant water resources.</data>
+    </edge>
+    <edge source="Grid storage batteries" target="renewable energy supply">
+      <data key="d2">stabilize</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Grid storage batteries stabilize renewable energy supply.</data>
+    </edge>
+    <edge source="Coal power plants" target="carbon dioxide">
+      <data key="d2">release</data>
+      <data key="d3">doc4_neuro_symbolic_knowledge_graphs.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Coal power plants release carbon dioxide into the atmosphere.</data>
+    </edge>
+    <edge source="Leonardo da Vinci" target="Mona Lisa">
+      <data key="d2">painted</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Leonardo da Vinci painted the Mona Lisa in Florence.</data>
+    </edge>
+    <edge source="Leonardo da Vinci" target="flying machines">
+      <data key="d2">designed</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Leonardo da Vinci designed flying machines in Italy.</data>
+    </edge>
+    <edge source="Michelangelo" target="David">
+      <data key="d2">sculpted</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Michelangelo sculpted David in Florence.</data>
+    </edge>
+    <edge source="Michelangelo" target="Sistine Chapel ceiling">
+      <data key="d2">painted</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Michelangelo painted the Sistine Chapel ceiling in Rome.</data>
+    </edge>
+    <edge source="Medici family" target="Leonardo da Vinci and Michelangelo">
+      <data key="d2">sponsored</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The Medici family sponsored Leonardo da Vinci and Michelangelo.</data>
+    </edge>
+    <edge source="Florence" target="Renaissance artists and scholars">
+      <data key="d2">produced</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Florence produced Renaissance artists and scholars.</data>
+    </edge>
+    <edge source="Galileo Galilei" target="Jupiter">
+      <data key="d2">observed</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Galileo Galilei observed Jupiter with telescopes.</data>
+    </edge>
+    <edge source="Galileo Galilei" target="Copernican theories">
+      <data key="d2">supported</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Galileo Galilei supported Copernican theories in Italy.</data>
+    </edge>
+    <edge source="Johannes Gutenberg" target="movable type printing press">
+      <data key="d2">invented</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Johannes Gutenberg invented the movable type printing press in Germany.</data>
+    </edge>
+    <edge source="Printing presses" target="scientific discoveries">
+      <data key="d2">published</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Printing presses published scientific discoveries across Europe.</data>
+    </edge>
+    <edge source="Isaac Newton" target="laws of motion">
+      <data key="d2">formulated</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Isaac Newton formulated the laws of motion in England.</data>
+    </edge>
+    <edge source="Albert Einstein" target="theory of relativity">
+      <data key="d2">published</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Albert Einstein published the theory of relativity.</data>
+    </edge>
+    <edge source="Marie Curie" target="radium and polonium">
+      <data key="d2">discovered</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Marie Curie discovered radium and polonium.</data>
+    </edge>
+    <edge source="Charles Darwin" target="On the Origin of Species">
+      <data key="d2">wrote</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Charles Darwin wrote On the Origin of Species.</data>
+    </edge>
+    <edge source="Industrial Revolution" target="Great Britain">
+      <data key="d2">started in</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The Industrial Revolution started in Great Britain.</data>
+    </edge>
+    <edge source="Steam engines" target="early industrial factories">
+      <data key="d2">powered</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Steam engines powered early industrial factories.</data>
+    </edge>
+    <edge source="William Shakespeare" target="Hamlet">
+      <data key="d2">wrote</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">William Shakespeare wrote Hamlet in London.</data>
+    </edge>
+    <edge source="Vincent van Gogh" target="The Starry Night">
+      <data key="d2">painted</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Vincent van Gogh painted The Starry Night in France.</data>
+    </edge>
+    <edge source="Roman Empire" target="extensive road networks">
+      <data key="d2">built</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">The Roman Empire built extensive road networks.</data>
+    </edge>
+    <edge source="Ancient Greeks" target="early democratic systems">
+      <data key="d2">developed</data>
+      <data key="d3">doc5_ai_hardware_and_compute.txt</data>
+      <data key="d4">batch</data>
+      <data key="d5">Ancient Greeks developed early democratic systems in Athens.</data>
+    </edge>
+  </graph>
+</graphml>

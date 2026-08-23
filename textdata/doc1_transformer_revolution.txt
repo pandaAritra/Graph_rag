@@ -8,3 +8,13 @@ Microsoft integrates ChatGPT into Copilot.
 Meta developed Llama for open source research.
 Nvidia produces GPUs for artificial intelligence.
 OpenAI buys GPUs from Nvidia.
+Google introduced the Transformer architecture in 2017.
+Transformers revolutionized natural language processing tasks.
+Anthropic developed the Claude language model.
+Amazon invested billions in Anthropic.
+Apple integrates AI capabilities into iOS.
+DeepMind solved protein folding with AlphaFold.
+HuggingFace hosts thousands of open source models.
+IBM developed Watson to compete in Jeopardy.
+Tesla uses neural networks for autonomous driving.
+OpenAI developed DALL-E for image generation.
