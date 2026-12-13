@@ -92,3 +92,4 @@ Once the web interface is open:
 * **Step 3:** Use the "Graph Type Selector" dropdown to swap between viewing the local graph and the online graph once the background task completes. 
 * **Step 4:** Ask the Chatbot a question! The system will dynamically trace the active graph and output a verifiable answer.
 * **Step 5:** (Optional) Click "Run Benchmark" to evaluate the extraction quality against the internal ground truth data.
+# Graph_rag
